@@ -1,0 +1,5 @@
+.git
+oracleJdk-26
+storage/hotel.sqlite
+storage/verify_pg.bat
+storage/test_db_connection.php
